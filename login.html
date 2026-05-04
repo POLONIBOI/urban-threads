@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login / Sign Up | Urban Threads</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">URBAN<span>THREADS</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html" id="navCartLink">Cart <span id="cartCount" class="cart-count">0</span></a>
+      <a href="login.html" id="navAuthLink" class="active">Login</a>
+    </nav>
+    <div class="user-info" id="userInfo"></div>
+  </header>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <div class="tabs">
+        <button id="tabLogin" class="tab active">Log In</button>
+        <button id="tabSignup" class="tab">Sign Up</button>
+      </div>
+
+      <form id="loginForm" class="auth-form">
+        <h2>Welcome back</h2>
+        <label>Email<input type="email" id="loginEmail" required /></label>
+        <label>Password<input type="password" id="loginPassword" required minlength="6" /></label>
+        <button type="submit" class="btn btn-primary">Log In</button>
+        <p class="msg" id="loginMsg"></p>
+      </form>
+
+      <form id="signupForm" class="auth-form hidden">
+        <h2>Create your account</h2>
+        <label>Full Name<input type="text" id="signupName" required /></label>
+        <label>Email<input type="email" id="signupEmail" required /></label>
+        <label>Password<input type="password" id="signupPassword" required minlength="6" /></label>
+        <button type="submit" class="btn btn-primary">Sign Up</button>
+        <p class="msg" id="signupMsg"></p>
+      </form>
+
+      <div class="divider"><span>or</span></div>
+      <button id="googleBtn" class="btn btn-google">Continue with Google</button>
+    </div>
+  </main>
+
+  <footer><p>&copy; 2026 Urban Threads.</p></footer>
+
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

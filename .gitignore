@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.env
+.vscode/
+.idea/
+
+# Assignment brief - keep local only
+*.txt

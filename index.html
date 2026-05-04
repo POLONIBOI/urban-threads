@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Urban Threads | Streetwear for the Bold</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">URBAN<span>THREADS</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html" id="navCartLink">Cart <span id="cartCount" class="cart-count">0</span></a>
+      <a href="login.html" id="navAuthLink">Login</a>
+    </nav>
+    <div class="user-info" id="userInfo"></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Wear the Streets.</h1>
+        <p>Hoodies, tees, sneakers and accessories built for everyday legends.</p>
+        <a href="shop.html" class="btn btn-primary">Shop the Drop</a>
+      </div>
+    </section>
+
+    <section class="categories">
+      <h2>Shop by Category</h2>
+      <div class="category-grid">
+        <a href="shop.html?category=Hoodies" class="category-card">
+          <div class="cat-img cat-hoodies"></div>
+          <h3>Hoodies</h3>
+        </a>
+        <a href="shop.html?category=T-shirts" class="category-card">
+          <div class="cat-img cat-tees"></div>
+          <h3>T-Shirts</h3>
+        </a>
+        <a href="shop.html?category=Sneakers" class="category-card">
+          <div class="cat-img cat-sneakers"></div>
+          <h3>Sneakers</h3>
+        </a>
+        <a href="shop.html?category=Accessories" class="category-card">
+          <div class="cat-img cat-accessories"></div>
+          <h3>Accessories</h3>
+        </a>
+      </div>
+    </section>
+
+    <section class="features">
+      <div class="feature"><h4>Free Shipping</h4><p>On orders over R500.</p></div>
+      <div class="feature"><h4>Easy Returns</h4><p>30-day return policy.</p></div>
+      <div class="feature"><h4>Secure Checkout</h4><p>Powered by Firebase.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Urban Threads.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

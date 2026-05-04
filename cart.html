@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Cart | Urban Threads</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">URBAN<span>THREADS</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="cart.html" id="navCartLink" class="active">Cart <span id="cartCount" class="cart-count">0</span></a>
+      <a href="login.html" id="navAuthLink">Login</a>
+    </nav>
+    <div class="user-info" id="userInfo"></div>
+  </header>
+
+  <main class="cart-main">
+    <h1>Your Cart</h1>
+
+    <div id="authGate" class="auth-gate hidden">
+      <p>You need to be logged in to view your cart.</p>
+      <a class="btn btn-primary" href="login.html">Log in</a>
+    </div>
+
+    <div id="cartContainer" class="hidden">
+      <div id="cartItems" class="cart-items"></div>
+      <aside class="cart-summary">
+        <h3>Order Summary</h3>
+        <div class="row"><span>Items</span><span id="sumItems">0</span></div>
+        <div class="row"><span>Subtotal</span><span id="sumSubtotal">R0.00</span></div>
+        <div class="row"><span>Shipping</span><span id="sumShipping">R0.00</span></div>
+        <div class="row total"><span>Total</span><span id="sumTotal">R0.00</span></div>
+        <button id="checkoutBtn" class="btn btn-primary">Checkout</button>
+        <button id="clearCartBtn" class="btn btn-ghost">Clear Cart</button>
+        <p id="checkoutMsg" class="msg"></p>
+      </aside>
+    </div>
+  </main>
+
+  <footer><p>&copy; 2026 Urban Threads.</p></footer>
+
+  <script type="module" src="js/cart.js"></script>
+</body>
+</html>

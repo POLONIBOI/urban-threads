@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop | Urban Threads</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand">URBAN<span>THREADS</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="cart.html" id="navCartLink">Cart <span id="cartCount" class="cart-count">0</span></a>
+      <a href="login.html" id="navAuthLink">Login</a>
+    </nav>
+    <div class="user-info" id="userInfo"></div>
+  </header>
+
+  <main class="shop-main">
+    <aside class="filters">
+      <h3>Categories</h3>
+      <ul class="filter-list" id="categoryFilters">
+        <li><button data-cat="All" class="active">All</button></li>
+        <li><button data-cat="Hoodies">Hoodies</button></li>
+        <li><button data-cat="T-shirts">T-shirts</button></li>
+        <li><button data-cat="Sneakers">Sneakers</button></li>
+        <li><button data-cat="Accessories">Accessories</button></li>
+      </ul>
+      <button id="seedBtn" class="btn btn-ghost" title="One-time: load sample products into Firestore">Seed sample products</button>
+    </aside>
+
+    <section class="products-area">
+      <h1 id="shopTitle">All Products</h1>
+      <div id="productGrid" class="product-grid">
+        <p class="loading">Loading products...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>&copy; 2026 Urban Threads.</p></footer>
+
+  <script type="module" src="js/shop.js"></script>
+</body>
+</html>
